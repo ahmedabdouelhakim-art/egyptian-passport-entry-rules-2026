@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the canonical Zenodo release."
+title: "Egyptian Passport Entry Rules 2026: Eight Source-Linked Travel Routes"
+type: dataset
+authors:
+  - family-names: Abdou
+    given-names: Ahmed
+    affiliation: VisaAdvisor.ai
+doi: "10.5281/zenodo.21744802"
+version: "13.0"
+date-released: 2026-08-01
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.21744802"
+abstract: >-
+  A bilingual Arabic-English dataset documenting eight selected travel routes
+  for Egyptian passport holders, supported by twelve source-log records. It is
+  a transparent sample of entry methods and conditions, not a complete
+  worldwide visa-free list or a passport-power ranking.
+keywords:
+  - Egyptian passport
+  - visa requirements
+  - visa-free travel
+  - visa on arrival
+  - eVisa
+  - ETA
+  - travel entry rules
+  - open travel data
+  - Arabic travel data
